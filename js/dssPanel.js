@@ -116,7 +116,7 @@ export function initDssPanel({
 
     container.querySelector("#dss-reset-local-btn")?.addEventListener("click", () => {
         if (!window.confirm("Kembalikan seluruh data iklim & titik RTH lokal ke data awal?")) return;
-        db.resetLocalDemoData();
+        db.resetLocalData()();
         notify("Data lokal direset. Memuat ulang halaman...", "info");
         setTimeout(() => window.location.reload(), 600);
     });
