@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGIS Prioritas RTH &amp; Iklim Mikro Kota Bandar Lampung (P1&ndash;P6)</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="topbar-left">
+            <button type="button" id="sidebar-toggle" class="topbar-toggle" title="Buka / Tutup Panel">&#9776;</button>
+            <div>
+                <h1>WebGIS Prioritas RTH &amp; Iklim Mikro Kota Bandar Lampung</h1>
+                <p class="topbar-sub">Kelompok 04 (IK-04) &bull; P1&ndash;P6 DSS Penambahan Ruang Terbuka Hijau</p>
+            </div>
+        </div>
+        <div class="topbar-badges">
+            <span class="top-badge">EPSG:4326</span>
+            <span id="db-mode-badge" class="top-badge top-badge-mode">Memuat DB...</span>
+        </div>
+    </header>
+
+    <main class="layout">
+        <aside id="sidebar" class="sidebar">
+            <nav class="sidebar-tabs" role="tablist">
+                <button type="button" class="tab-btn active" data-tab="tab-layers">Layer P1&ndash;P6</button>
+                <button type="button" class="tab-btn" data-tab="tab-p5">P5 Dinamis</button>
+                <button type="button" class="tab-btn" data-tab="tab-rth">CRUD RTH</button>
+                <button type="button" class="tab-btn" data-tab="tab-spatial">Spasial</button>
+                <button type="button" class="tab-btn" data-tab="tab-dss">DSS &amp; Info</button>
+            </nav>
+
+            <div class="sidebar-body">
+                <section id="tab-layers" class="tab-pane active"></section>
+                <section id="tab-p5" class="tab-pane"></section>
+                <section id="tab-rth" class="tab-pane"></section>
+                <section id="tab-spatial" class="tab-pane"></section>
+                <section id="tab-dss" class="tab-pane"></section>
+            </div>
+        </aside>
+
+        <div class="map-wrap">
+            <div id="map"></div>
+            <div id="pick-banner" class="pick-banner" style="display:none;"></div>
+        </div>
+    </main>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@turf/turf@7.1.0/turf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
