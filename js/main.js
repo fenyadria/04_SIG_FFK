@@ -33,10 +33,7 @@ import { initRthCrudPanel } from "./rthCrudPanel.js";
 import { initSpatialPanel } from "./spatialPanel.js";
 import { initDssPanel } from "./dssPanel.js";
 
-// ============================================================================
 // Titik Masuk Utama WebGIS Prioritas RTH & Iklim Mikro Kota Bandar Lampung
-// ============================================================================
-
 function notify(message, type = "info") {
     const container = document.getElementById("toast-container");
     if (!container) return;
