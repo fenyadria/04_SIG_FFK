@@ -1,0 +1,39 @@
+-- Seed 30 Titik RTH Eksisting Kota Bandar Lampung (Digitasi Mandiri)
+
+DELETE FROM public.titik_rth
+WHERE sumber = 'Ekstraksi RTH Eksisting (Sentinel-2 / QGIS)'
+   OR sumber LIKE 'Digitasi Mandiri%(Citra Satelit & Verifikasi Lokasi)';
+
+INSERT INTO public.titik_rth (
+    nama_rth, kategori, luas_m2, keterangan, sumber, is_simulasi, lat, lon, geom
+) VALUES
+    ('Taman Gajah (Lampung Elephant Park)', 'Taman Kota', 14500, 'Kecamatan Enggal (Estimasi 1.45 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.421620, 105.258120, ST_SetSRID(ST_MakePoint(105.258120, -5.421620), 4326)),
+    ('Lapangan Korpri & Taman Kantor Gubernur', 'Taman Kota', 28000, 'Kecamatan Telukbetung Selatan (Estimasi 2.8 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.442780, 105.257250, ST_SetSRID(ST_MakePoint(105.257250, -5.442780), 4326)),
+    ('Taman Saburai Enggal', 'Lapangan Publik', 21000, 'Kecamatan Enggal (Estimasi 2.1 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.423100, 105.259150, ST_SetSRID(ST_MakePoint(105.259150, -5.423100), 4326)),
+    ('PKOR Way Halim (Pusat Kegiatan Olahraga)', 'Lapangan Publik', 125000, 'Kecamatan Way Halim (Estimasi 12.5 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.383200, 105.280400, ST_SetSRID(ST_MakePoint(105.280400, -5.383200), 4326)),
+    ('Hutan Kota Kampus Universitas Lampung', 'Hutan Kota', 184000, 'Kecamatan Rajabasa (Estimasi 18.4 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.363800, 105.241200, ST_SetSRID(ST_MakePoint(105.241200, -5.363800), 4326)),
+    ('Embung & RTH Kebun Raya Unila', 'RTH Pendidikan / Kampus', 42000, 'Kecamatan Rajabasa (Estimasi 4.2 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.367400, 105.245800, ST_SetSRID(ST_MakePoint(105.245800, -5.367400), 4326)),
+    ('Taman Diponegoro Telukbetung', 'Taman Kota', 6500, 'Kecamatan Telukbetung Utara (Estimasi 0.65 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.436850, 105.256450, ST_SetSRID(ST_MakePoint(105.256450, -5.436850), 4326)),
+    ('Taman Tugu Adipura Bandar Lampung', 'Taman Kota', 4500, 'Kecamatan Enggal (Estimasi 0.45 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.420180, 105.258480, ST_SetSRID(ST_MakePoint(105.258480, -5.420180), 4326)),
+    ('Stadion Pahoman & RTH Sekitarnya', 'Lapangan Publik', 39000, 'Kecamatan Telukbetung Utara (Estimasi 3.9 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.428250, 105.265400, ST_SetSRID(ST_MakePoint(105.265400, -5.428250), 4326)),
+    ('Taman Makam Pahlawan Tanjungkarang', 'Taman Kota', 24000, 'Kecamatan Tanjungkarang Pusat (Estimasi 2.4 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.405200, 105.258900, ST_SetSRID(ST_MakePoint(105.258900, -5.405200), 4326)),
+    ('Taman Wisata Lembah Hijau', 'Taman Wisata Alam', 150000, 'Kecamatan Tanjungkarang Barat (Estimasi 15.0 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.415800, 105.224800, ST_SetSRID(ST_MakePoint(105.224800, -5.415800), 4326)),
+    ('Taman Wisata Alam Wira Garden', 'Taman Wisata Alam', 120000, 'Kecamatan Telukbetung Barat (Estimasi 12.0 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.444500, 105.233500, ST_SetSRID(ST_MakePoint(105.233500, -5.444500), 4326)),
+    ('Taman Hutan Rakyat Wan Abdul Rachman (Pintu Kemiling)', 'Hutan Kota', 250000, 'Kecamatan Kemiling (Estimasi 25.0 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.398200, 105.197500, ST_SetSRID(ST_MakePoint(105.197500, -5.398200), 4326)),
+    ('Lapangan Kalpataru Kemiling', 'Lapangan Publik', 18000, 'Kecamatan Kemiling (Estimasi 1.8 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.390500, 105.217800, ST_SetSRID(ST_MakePoint(105.217800, -5.390500), 4326)),
+    ('RTH Kampus UIN Raden Intan Lampung', 'RTH Pendidikan / Kampus', 142000, 'Kecamatan Sukarame (Estimasi 14.2 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.381900, 105.298500, ST_SetSRID(ST_MakePoint(105.298500, -5.381900), 4326)),
+    ('RTH & Embung Kampus ITERA (Batas Sukarame)', 'RTH Pendidikan / Kampus', 95000, 'Kecamatan Sukarame (Estimasi 9.5 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.360100, 105.311200, ST_SetSRID(ST_MakePoint(105.311200, -5.360100), 4326)),
+    ('Taman UMKM Bung Karno Gatot Subroto', 'Taman Kota', 7500, 'Kecamatan Enggal (Estimasi 0.75 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.431400, 105.271200, ST_SetSRID(ST_MakePoint(105.271200, -5.431400), 4326)),
+    ('Taman Masjid Agung Al-Furqon', 'Taman Kota', 13000, 'Kecamatan Telukbetung Utara (Estimasi 1.3 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.432800, 105.254600, ST_SetSRID(ST_MakePoint(105.254600, -5.432800), 4326)),
+    ('Taman Sumur Putri Telukbetung', 'Taman Wisata Alam', 19000, 'Kecamatan Telukbetung Barat (Estimasi 1.9 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.439600, 105.241500, ST_SetSRID(ST_MakePoint(105.241500, -5.439600), 4326)),
+    ('Lapangan Baruna Panjang', 'Lapangan Publik', 16000, 'Kecamatan Panjang (Estimasi 1.6 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.468500, 105.317500, ST_SetSRID(ST_MakePoint(105.317500, -5.468500), 4326)),
+    ('Taman & RTH Pesisir Ketapang Panjang', 'Hutan Kota', 22000, 'Kecamatan Panjang (Estimasi 2.2 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.458200, 105.309500, ST_SetSRID(ST_MakePoint(105.309500, -5.458200), 4326)),
+    ('Taman Pulau Pasaran (RTH Mangrove)', 'Hutan Kota', 31000, 'Kecamatan Telukbetung Timur (Estimasi 3.1 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.461200, 105.263800, ST_SetSRID(ST_MakePoint(105.263800, -5.461200), 4326)),
+    ('Taman Hutan Kota Way Kandis Tanjung Senang', 'Hutan Kota', 46000, 'Kecamatan Tanjung Senang (Estimasi 4.6 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.359500, 105.277800, ST_SetSRID(ST_MakePoint(105.277800, -5.359500), 4326)),
+    ('Lapangan Merdeka Tanjungkarang Timur', 'Lapangan Publik', 11000, 'Kecamatan Tanjungkarang Timur (Estimasi 1.1 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.408800, 105.268200, ST_SetSRID(ST_MakePoint(105.268200, -5.408800), 4326)),
+    ('RTH Jalur Hijau Jl. Pagar Alam (Kedaton)', 'Taman Kota', 8500, 'Kecamatan Kedaton (Estimasi 0.85 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.392100, 105.251900, ST_SetSRID(ST_MakePoint(105.251900, -5.392100), 4326)),
+    ('Taman RTH Langkapura (Bukit Asri)', 'Taman Kota', 12500, 'Kecamatan Langkapura (Estimasi 1.25 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.399200, 105.231400, ST_SetSRID(ST_MakePoint(105.231400, -5.399200), 4326)),
+    ('RTH Saburai / Jalur Hijau Kedamaian', 'Taman Kota', 9000, 'Kecamatan Kedamaian (Estimasi 0.9 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.414800, 105.279500, ST_SetSRID(ST_MakePoint(105.279500, -5.414800), 4326)),
+    ('RTH Perbukitan Sukabumi (Campang Raya)', 'Hutan Kota', 54000, 'Kecamatan Sukabumi (Estimasi 5.4 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.412500, 105.304500, ST_SetSRID(ST_MakePoint(105.304500, -5.412500), 4326)),
+    ('RTH & Taman Labuhan Ratu (Kampung Baru)', 'Taman Kota', 11500, 'Kecamatan Labuhan Ratu (Estimasi 1.15 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.374200, 105.254200, ST_SetSRID(ST_MakePoint(105.254200, -5.374200), 4326)),
+    ('Taman Pesisir Bumi Waras (Sukaraja)', 'Taman Kota', 8000, 'Kecamatan Bumi Waras (Estimasi 0.8 Ha)', 'Digitasi Mandiri (Citra Satelit & Verifikasi Lokasi)', FALSE, -5.448800, 105.274200, ST_SetSRID(ST_MakePoint(105.274200, -5.448800), 4326));
