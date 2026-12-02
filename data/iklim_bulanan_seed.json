@@ -1,0 +1,1802 @@
+[
+  {
+    "kdcpum": "18.71.01",
+    "nama_kecamatan": "Kedaton",
+    "periode": "2026-01",
+    "suhu_rata2_c": 33.22,
+    "curah_hujan_mm": 388.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.02",
+    "nama_kecamatan": "Sukarame",
+    "periode": "2026-01",
+    "suhu_rata2_c": 29.83,
+    "curah_hujan_mm": 388.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.03",
+    "nama_kecamatan": "Tanjungkarang Barat",
+    "periode": "2026-01",
+    "suhu_rata2_c": 31.13,
+    "curah_hujan_mm": 418.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.04",
+    "nama_kecamatan": "Panjang",
+    "periode": "2026-01",
+    "suhu_rata2_c": 36.5,
+    "curah_hujan_mm": 371.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.05",
+    "nama_kecamatan": "Tanjungkarang Timur",
+    "periode": "2026-01",
+    "suhu_rata2_c": 35.31,
+    "curah_hujan_mm": 388.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.06",
+    "nama_kecamatan": "Tanjungkarang Pusat",
+    "periode": "2026-01",
+    "suhu_rata2_c": 33.86,
+    "curah_hujan_mm": 388.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.07",
+    "nama_kecamatan": "Telukbetung Selatan",
+    "periode": "2026-01",
+    "suhu_rata2_c": 34.94,
+    "curah_hujan_mm": 349.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.08",
+    "nama_kecamatan": "Telukbetung Barat",
+    "periode": "2026-01",
+    "suhu_rata2_c": 31.57,
+    "curah_hujan_mm": 418.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.09",
+    "nama_kecamatan": "Telukbetung Utara",
+    "periode": "2026-01",
+    "suhu_rata2_c": 35.51,
+    "curah_hujan_mm": 349.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.10",
+    "nama_kecamatan": "Rajabasa",
+    "periode": "2026-01",
+    "suhu_rata2_c": 35.0,
+    "curah_hujan_mm": 388.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.11",
+    "nama_kecamatan": "Tanjung Senang",
+    "periode": "2026-01",
+    "suhu_rata2_c": 30.68,
+    "curah_hujan_mm": 388.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.12",
+    "nama_kecamatan": "Sukabumi",
+    "periode": "2026-01",
+    "suhu_rata2_c": 34.03,
+    "curah_hujan_mm": 349.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.13",
+    "nama_kecamatan": "Kemiling",
+    "periode": "2026-01",
+    "suhu_rata2_c": 32.35,
+    "curah_hujan_mm": 444.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.14",
+    "nama_kecamatan": "Labuhan Ratu",
+    "periode": "2026-01",
+    "suhu_rata2_c": 34.23,
+    "curah_hujan_mm": 388.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.15",
+    "nama_kecamatan": "Way Halim",
+    "periode": "2026-01",
+    "suhu_rata2_c": 32.84,
+    "curah_hujan_mm": 388.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.16",
+    "nama_kecamatan": "Langkapura",
+    "periode": "2026-01",
+    "suhu_rata2_c": 34.66,
+    "curah_hujan_mm": 444.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.17",
+    "nama_kecamatan": "Enggal",
+    "periode": "2026-01",
+    "suhu_rata2_c": 35.49,
+    "curah_hujan_mm": 349.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.18",
+    "nama_kecamatan": "Kedamaian",
+    "periode": "2026-01",
+    "suhu_rata2_c": 34.73,
+    "curah_hujan_mm": 349.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.19",
+    "nama_kecamatan": "Telukbetung Timur",
+    "periode": "2026-01",
+    "suhu_rata2_c": 32.51,
+    "curah_hujan_mm": 349.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.20",
+    "nama_kecamatan": "Bumi Waras",
+    "periode": "2026-01",
+    "suhu_rata2_c": 36.83,
+    "curah_hujan_mm": 349.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.01",
+    "nama_kecamatan": "Kedaton",
+    "periode": "2026-02",
+    "suhu_rata2_c": 33.55,
+    "curah_hujan_mm": 290.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.02",
+    "nama_kecamatan": "Sukarame",
+    "periode": "2026-02",
+    "suhu_rata2_c": 30.16,
+    "curah_hujan_mm": 290.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.03",
+    "nama_kecamatan": "Tanjungkarang Barat",
+    "periode": "2026-02",
+    "suhu_rata2_c": 31.46,
+    "curah_hujan_mm": 317.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.04",
+    "nama_kecamatan": "Panjang",
+    "periode": "2026-02",
+    "suhu_rata2_c": 36.74,
+    "curah_hujan_mm": 297.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.05",
+    "nama_kecamatan": "Tanjungkarang Timur",
+    "periode": "2026-02",
+    "suhu_rata2_c": 35.64,
+    "curah_hujan_mm": 290.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.06",
+    "nama_kecamatan": "Tanjungkarang Pusat",
+    "periode": "2026-02",
+    "suhu_rata2_c": 34.19,
+    "curah_hujan_mm": 290.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.07",
+    "nama_kecamatan": "Telukbetung Selatan",
+    "periode": "2026-02",
+    "suhu_rata2_c": 35.2,
+    "curah_hujan_mm": 285.6,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.08",
+    "nama_kecamatan": "Telukbetung Barat",
+    "periode": "2026-02",
+    "suhu_rata2_c": 31.9,
+    "curah_hujan_mm": 317.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.09",
+    "nama_kecamatan": "Telukbetung Utara",
+    "periode": "2026-02",
+    "suhu_rata2_c": 35.77,
+    "curah_hujan_mm": 285.6,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.10",
+    "nama_kecamatan": "Rajabasa",
+    "periode": "2026-02",
+    "suhu_rata2_c": 35.33,
+    "curah_hujan_mm": 290.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.11",
+    "nama_kecamatan": "Tanjung Senang",
+    "periode": "2026-02",
+    "suhu_rata2_c": 31.01,
+    "curah_hujan_mm": 290.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.12",
+    "nama_kecamatan": "Sukabumi",
+    "periode": "2026-02",
+    "suhu_rata2_c": 34.3,
+    "curah_hujan_mm": 285.6,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.13",
+    "nama_kecamatan": "Kemiling",
+    "periode": "2026-02",
+    "suhu_rata2_c": 32.73,
+    "curah_hujan_mm": 328.2,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.14",
+    "nama_kecamatan": "Labuhan Ratu",
+    "periode": "2026-02",
+    "suhu_rata2_c": 34.56,
+    "curah_hujan_mm": 290.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.15",
+    "nama_kecamatan": "Way Halim",
+    "periode": "2026-02",
+    "suhu_rata2_c": 33.17,
+    "curah_hujan_mm": 290.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.16",
+    "nama_kecamatan": "Langkapura",
+    "periode": "2026-02",
+    "suhu_rata2_c": 35.04,
+    "curah_hujan_mm": 328.2,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.17",
+    "nama_kecamatan": "Enggal",
+    "periode": "2026-02",
+    "suhu_rata2_c": 35.75,
+    "curah_hujan_mm": 285.6,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.18",
+    "nama_kecamatan": "Kedamaian",
+    "periode": "2026-02",
+    "suhu_rata2_c": 34.99,
+    "curah_hujan_mm": 285.6,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.19",
+    "nama_kecamatan": "Telukbetung Timur",
+    "periode": "2026-02",
+    "suhu_rata2_c": 32.77,
+    "curah_hujan_mm": 285.6,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.20",
+    "nama_kecamatan": "Bumi Waras",
+    "periode": "2026-02",
+    "suhu_rata2_c": 37.11,
+    "curah_hujan_mm": 285.6,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.01",
+    "nama_kecamatan": "Kedaton",
+    "periode": "2026-03",
+    "suhu_rata2_c": 34.06,
+    "curah_hujan_mm": 305.8,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.02",
+    "nama_kecamatan": "Sukarame",
+    "periode": "2026-03",
+    "suhu_rata2_c": 30.67,
+    "curah_hujan_mm": 305.8,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.03",
+    "nama_kecamatan": "Tanjungkarang Barat",
+    "periode": "2026-03",
+    "suhu_rata2_c": 31.99,
+    "curah_hujan_mm": 290.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.04",
+    "nama_kecamatan": "Panjang",
+    "periode": "2026-03",
+    "suhu_rata2_c": 37.32,
+    "curah_hujan_mm": 251.8,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.05",
+    "nama_kecamatan": "Tanjungkarang Timur",
+    "periode": "2026-03",
+    "suhu_rata2_c": 36.15,
+    "curah_hujan_mm": 305.8,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.06",
+    "nama_kecamatan": "Tanjungkarang Pusat",
+    "periode": "2026-03",
+    "suhu_rata2_c": 34.7,
+    "curah_hujan_mm": 305.8,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.07",
+    "nama_kecamatan": "Telukbetung Selatan",
+    "periode": "2026-03",
+    "suhu_rata2_c": 35.81,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.08",
+    "nama_kecamatan": "Telukbetung Barat",
+    "periode": "2026-03",
+    "suhu_rata2_c": 32.44,
+    "curah_hujan_mm": 290.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.09",
+    "nama_kecamatan": "Telukbetung Utara",
+    "periode": "2026-03",
+    "suhu_rata2_c": 36.38,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.10",
+    "nama_kecamatan": "Rajabasa",
+    "periode": "2026-03",
+    "suhu_rata2_c": 35.84,
+    "curah_hujan_mm": 305.8,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.11",
+    "nama_kecamatan": "Tanjung Senang",
+    "periode": "2026-03",
+    "suhu_rata2_c": 31.52,
+    "curah_hujan_mm": 305.8,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.12",
+    "nama_kecamatan": "Sukabumi",
+    "periode": "2026-03",
+    "suhu_rata2_c": 34.9,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.13",
+    "nama_kecamatan": "Kemiling",
+    "periode": "2026-03",
+    "suhu_rata2_c": 33.29,
+    "curah_hujan_mm": 337.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.14",
+    "nama_kecamatan": "Labuhan Ratu",
+    "periode": "2026-03",
+    "suhu_rata2_c": 35.07,
+    "curah_hujan_mm": 305.8,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.15",
+    "nama_kecamatan": "Way Halim",
+    "periode": "2026-03",
+    "suhu_rata2_c": 33.68,
+    "curah_hujan_mm": 305.8,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.16",
+    "nama_kecamatan": "Langkapura",
+    "periode": "2026-03",
+    "suhu_rata2_c": 35.6,
+    "curah_hujan_mm": 337.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.17",
+    "nama_kecamatan": "Enggal",
+    "periode": "2026-03",
+    "suhu_rata2_c": 36.36,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.18",
+    "nama_kecamatan": "Kedamaian",
+    "periode": "2026-03",
+    "suhu_rata2_c": 35.6,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.19",
+    "nama_kecamatan": "Telukbetung Timur",
+    "periode": "2026-03",
+    "suhu_rata2_c": 33.37,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.20",
+    "nama_kecamatan": "Bumi Waras",
+    "periode": "2026-03",
+    "suhu_rata2_c": 37.7,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.01",
+    "nama_kecamatan": "Kedaton",
+    "periode": "2026-04",
+    "suhu_rata2_c": 34.58,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.02",
+    "nama_kecamatan": "Sukarame",
+    "periode": "2026-04",
+    "suhu_rata2_c": 31.19,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.03",
+    "nama_kecamatan": "Tanjungkarang Barat",
+    "periode": "2026-04",
+    "suhu_rata2_c": 32.5,
+    "curah_hujan_mm": 246.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.04",
+    "nama_kecamatan": "Panjang",
+    "periode": "2026-04",
+    "suhu_rata2_c": 37.76,
+    "curah_hujan_mm": 282.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.05",
+    "nama_kecamatan": "Tanjungkarang Timur",
+    "periode": "2026-04",
+    "suhu_rata2_c": 36.67,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.06",
+    "nama_kecamatan": "Tanjungkarang Pusat",
+    "periode": "2026-04",
+    "suhu_rata2_c": 35.22,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.07",
+    "nama_kecamatan": "Telukbetung Selatan",
+    "periode": "2026-04",
+    "suhu_rata2_c": 36.31,
+    "curah_hujan_mm": 234.2,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.08",
+    "nama_kecamatan": "Telukbetung Barat",
+    "periode": "2026-04",
+    "suhu_rata2_c": 32.94,
+    "curah_hujan_mm": 246.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.09",
+    "nama_kecamatan": "Telukbetung Utara",
+    "periode": "2026-04",
+    "suhu_rata2_c": 36.88,
+    "curah_hujan_mm": 234.2,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.10",
+    "nama_kecamatan": "Rajabasa",
+    "periode": "2026-04",
+    "suhu_rata2_c": 36.36,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.11",
+    "nama_kecamatan": "Tanjung Senang",
+    "periode": "2026-04",
+    "suhu_rata2_c": 32.04,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.12",
+    "nama_kecamatan": "Sukabumi",
+    "periode": "2026-04",
+    "suhu_rata2_c": 35.4,
+    "curah_hujan_mm": 234.2,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.13",
+    "nama_kecamatan": "Kemiling",
+    "periode": "2026-04",
+    "suhu_rata2_c": 33.77,
+    "curah_hujan_mm": 241.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.14",
+    "nama_kecamatan": "Labuhan Ratu",
+    "periode": "2026-04",
+    "suhu_rata2_c": 35.59,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.15",
+    "nama_kecamatan": "Way Halim",
+    "periode": "2026-04",
+    "suhu_rata2_c": 34.2,
+    "curah_hujan_mm": 256.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.16",
+    "nama_kecamatan": "Langkapura",
+    "periode": "2026-04",
+    "suhu_rata2_c": 36.08,
+    "curah_hujan_mm": 241.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.17",
+    "nama_kecamatan": "Enggal",
+    "periode": "2026-04",
+    "suhu_rata2_c": 36.86,
+    "curah_hujan_mm": 234.2,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.18",
+    "nama_kecamatan": "Kedamaian",
+    "periode": "2026-04",
+    "suhu_rata2_c": 36.1,
+    "curah_hujan_mm": 234.2,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.19",
+    "nama_kecamatan": "Telukbetung Timur",
+    "periode": "2026-04",
+    "suhu_rata2_c": 33.89,
+    "curah_hujan_mm": 234.2,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.20",
+    "nama_kecamatan": "Bumi Waras",
+    "periode": "2026-04",
+    "suhu_rata2_c": 38.22,
+    "curah_hujan_mm": 234.2,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.01",
+    "nama_kecamatan": "Kedaton",
+    "periode": "2026-05",
+    "suhu_rata2_c": 34.97,
+    "curah_hujan_mm": 199.9,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.02",
+    "nama_kecamatan": "Sukarame",
+    "periode": "2026-05",
+    "suhu_rata2_c": 31.58,
+    "curah_hujan_mm": 199.9,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.03",
+    "nama_kecamatan": "Tanjungkarang Barat",
+    "periode": "2026-05",
+    "suhu_rata2_c": 32.72,
+    "curah_hujan_mm": 199.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.04",
+    "nama_kecamatan": "Panjang",
+    "periode": "2026-05",
+    "suhu_rata2_c": 38.22,
+    "curah_hujan_mm": 211.2,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.05",
+    "nama_kecamatan": "Tanjungkarang Timur",
+    "periode": "2026-05",
+    "suhu_rata2_c": 37.06,
+    "curah_hujan_mm": 199.9,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.06",
+    "nama_kecamatan": "Tanjungkarang Pusat",
+    "periode": "2026-05",
+    "suhu_rata2_c": 35.61,
+    "curah_hujan_mm": 199.9,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.07",
+    "nama_kecamatan": "Telukbetung Selatan",
+    "periode": "2026-05",
+    "suhu_rata2_c": 36.78,
+    "curah_hujan_mm": 163.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.08",
+    "nama_kecamatan": "Telukbetung Barat",
+    "periode": "2026-05",
+    "suhu_rata2_c": 33.17,
+    "curah_hujan_mm": 199.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.09",
+    "nama_kecamatan": "Telukbetung Utara",
+    "periode": "2026-05",
+    "suhu_rata2_c": 37.35,
+    "curah_hujan_mm": 163.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.10",
+    "nama_kecamatan": "Rajabasa",
+    "periode": "2026-05",
+    "suhu_rata2_c": 36.75,
+    "curah_hujan_mm": 199.9,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.11",
+    "nama_kecamatan": "Tanjung Senang",
+    "periode": "2026-05",
+    "suhu_rata2_c": 32.43,
+    "curah_hujan_mm": 199.9,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.12",
+    "nama_kecamatan": "Sukabumi",
+    "periode": "2026-05",
+    "suhu_rata2_c": 35.88,
+    "curah_hujan_mm": 163.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.13",
+    "nama_kecamatan": "Kemiling",
+    "periode": "2026-05",
+    "suhu_rata2_c": 34.0,
+    "curah_hujan_mm": 208.8,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.14",
+    "nama_kecamatan": "Labuhan Ratu",
+    "periode": "2026-05",
+    "suhu_rata2_c": 35.98,
+    "curah_hujan_mm": 199.9,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.15",
+    "nama_kecamatan": "Way Halim",
+    "periode": "2026-05",
+    "suhu_rata2_c": 34.59,
+    "curah_hujan_mm": 199.9,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.16",
+    "nama_kecamatan": "Langkapura",
+    "periode": "2026-05",
+    "suhu_rata2_c": 36.31,
+    "curah_hujan_mm": 208.8,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.17",
+    "nama_kecamatan": "Enggal",
+    "periode": "2026-05",
+    "suhu_rata2_c": 37.33,
+    "curah_hujan_mm": 163.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.18",
+    "nama_kecamatan": "Kedamaian",
+    "periode": "2026-05",
+    "suhu_rata2_c": 36.57,
+    "curah_hujan_mm": 163.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.19",
+    "nama_kecamatan": "Telukbetung Timur",
+    "periode": "2026-05",
+    "suhu_rata2_c": 34.35,
+    "curah_hujan_mm": 163.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.20",
+    "nama_kecamatan": "Bumi Waras",
+    "periode": "2026-05",
+    "suhu_rata2_c": 38.69,
+    "curah_hujan_mm": 163.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.01",
+    "nama_kecamatan": "Kedaton",
+    "periode": "2026-06",
+    "suhu_rata2_c": 35.16,
+    "curah_hujan_mm": 99.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.02",
+    "nama_kecamatan": "Sukarame",
+    "periode": "2026-06",
+    "suhu_rata2_c": 31.77,
+    "curah_hujan_mm": 99.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.03",
+    "nama_kecamatan": "Tanjungkarang Barat",
+    "periode": "2026-06",
+    "suhu_rata2_c": 32.72,
+    "curah_hujan_mm": 119.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.04",
+    "nama_kecamatan": "Panjang",
+    "periode": "2026-06",
+    "suhu_rata2_c": 38.27,
+    "curah_hujan_mm": 95.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.05",
+    "nama_kecamatan": "Tanjungkarang Timur",
+    "periode": "2026-06",
+    "suhu_rata2_c": 37.25,
+    "curah_hujan_mm": 99.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.06",
+    "nama_kecamatan": "Tanjungkarang Pusat",
+    "periode": "2026-06",
+    "suhu_rata2_c": 35.8,
+    "curah_hujan_mm": 99.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.07",
+    "nama_kecamatan": "Telukbetung Selatan",
+    "periode": "2026-06",
+    "suhu_rata2_c": 37.08,
+    "curah_hujan_mm": 88.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.08",
+    "nama_kecamatan": "Telukbetung Barat",
+    "periode": "2026-06",
+    "suhu_rata2_c": 33.16,
+    "curah_hujan_mm": 119.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.09",
+    "nama_kecamatan": "Telukbetung Utara",
+    "periode": "2026-06",
+    "suhu_rata2_c": 37.65,
+    "curah_hujan_mm": 88.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.10",
+    "nama_kecamatan": "Rajabasa",
+    "periode": "2026-06",
+    "suhu_rata2_c": 36.94,
+    "curah_hujan_mm": 99.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.11",
+    "nama_kecamatan": "Tanjung Senang",
+    "periode": "2026-06",
+    "suhu_rata2_c": 32.62,
+    "curah_hujan_mm": 99.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.12",
+    "nama_kecamatan": "Sukabumi",
+    "periode": "2026-06",
+    "suhu_rata2_c": 36.16,
+    "curah_hujan_mm": 88.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.13",
+    "nama_kecamatan": "Kemiling",
+    "periode": "2026-06",
+    "suhu_rata2_c": 34.0,
+    "curah_hujan_mm": 120.2,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.14",
+    "nama_kecamatan": "Labuhan Ratu",
+    "periode": "2026-06",
+    "suhu_rata2_c": 36.17,
+    "curah_hujan_mm": 99.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.15",
+    "nama_kecamatan": "Way Halim",
+    "periode": "2026-06",
+    "suhu_rata2_c": 34.78,
+    "curah_hujan_mm": 99.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.16",
+    "nama_kecamatan": "Langkapura",
+    "periode": "2026-06",
+    "suhu_rata2_c": 36.31,
+    "curah_hujan_mm": 120.2,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.17",
+    "nama_kecamatan": "Enggal",
+    "periode": "2026-06",
+    "suhu_rata2_c": 37.63,
+    "curah_hujan_mm": 88.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.18",
+    "nama_kecamatan": "Kedamaian",
+    "periode": "2026-06",
+    "suhu_rata2_c": 36.87,
+    "curah_hujan_mm": 88.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.19",
+    "nama_kecamatan": "Telukbetung Timur",
+    "periode": "2026-06",
+    "suhu_rata2_c": 34.63,
+    "curah_hujan_mm": 88.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.20",
+    "nama_kecamatan": "Bumi Waras",
+    "periode": "2026-06",
+    "suhu_rata2_c": 38.96,
+    "curah_hujan_mm": 88.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.01",
+    "nama_kecamatan": "Kedaton",
+    "periode": "2026-07",
+    "suhu_rata2_c": 35.0,
+    "curah_hujan_mm": 48.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.02",
+    "nama_kecamatan": "Sukarame",
+    "periode": "2026-07",
+    "suhu_rata2_c": 31.61,
+    "curah_hujan_mm": 48.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.03",
+    "nama_kecamatan": "Tanjungkarang Barat",
+    "periode": "2026-07",
+    "suhu_rata2_c": 32.09,
+    "curah_hujan_mm": 55.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.04",
+    "nama_kecamatan": "Panjang",
+    "periode": "2026-07",
+    "suhu_rata2_c": 37.97,
+    "curah_hujan_mm": 54.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.05",
+    "nama_kecamatan": "Tanjungkarang Timur",
+    "periode": "2026-07",
+    "suhu_rata2_c": 37.09,
+    "curah_hujan_mm": 48.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.06",
+    "nama_kecamatan": "Tanjungkarang Pusat",
+    "periode": "2026-07",
+    "suhu_rata2_c": 35.64,
+    "curah_hujan_mm": 48.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.07",
+    "nama_kecamatan": "Telukbetung Selatan",
+    "periode": "2026-07",
+    "suhu_rata2_c": 36.79,
+    "curah_hujan_mm": 52.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.08",
+    "nama_kecamatan": "Telukbetung Barat",
+    "periode": "2026-07",
+    "suhu_rata2_c": 32.54,
+    "curah_hujan_mm": 55.7,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.09",
+    "nama_kecamatan": "Telukbetung Utara",
+    "periode": "2026-07",
+    "suhu_rata2_c": 37.36,
+    "curah_hujan_mm": 52.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.10",
+    "nama_kecamatan": "Rajabasa",
+    "periode": "2026-07",
+    "suhu_rata2_c": 36.78,
+    "curah_hujan_mm": 48.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.11",
+    "nama_kecamatan": "Tanjung Senang",
+    "periode": "2026-07",
+    "suhu_rata2_c": 32.46,
+    "curah_hujan_mm": 48.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.12",
+    "nama_kecamatan": "Sukabumi",
+    "periode": "2026-07",
+    "suhu_rata2_c": 35.88,
+    "curah_hujan_mm": 52.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.13",
+    "nama_kecamatan": "Kemiling",
+    "periode": "2026-07",
+    "suhu_rata2_c": 33.53,
+    "curah_hujan_mm": 53.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.14",
+    "nama_kecamatan": "Labuhan Ratu",
+    "periode": "2026-07",
+    "suhu_rata2_c": 36.01,
+    "curah_hujan_mm": 48.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.15",
+    "nama_kecamatan": "Way Halim",
+    "periode": "2026-07",
+    "suhu_rata2_c": 34.62,
+    "curah_hujan_mm": 48.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.16",
+    "nama_kecamatan": "Langkapura",
+    "periode": "2026-07",
+    "suhu_rata2_c": 35.84,
+    "curah_hujan_mm": 53.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.17",
+    "nama_kecamatan": "Enggal",
+    "periode": "2026-07",
+    "suhu_rata2_c": 37.34,
+    "curah_hujan_mm": 52.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.18",
+    "nama_kecamatan": "Kedamaian",
+    "periode": "2026-07",
+    "suhu_rata2_c": 36.58,
+    "curah_hujan_mm": 52.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.19",
+    "nama_kecamatan": "Telukbetung Timur",
+    "periode": "2026-07",
+    "suhu_rata2_c": 34.34,
+    "curah_hujan_mm": 52.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.20",
+    "nama_kecamatan": "Bumi Waras",
+    "periode": "2026-07",
+    "suhu_rata2_c": 38.69,
+    "curah_hujan_mm": 52.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.01",
+    "nama_kecamatan": "Kedaton",
+    "periode": "2026-08",
+    "suhu_rata2_c": 35.73,
+    "curah_hujan_mm": 53.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.02",
+    "nama_kecamatan": "Sukarame",
+    "periode": "2026-08",
+    "suhu_rata2_c": 32.34,
+    "curah_hujan_mm": 53.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.03",
+    "nama_kecamatan": "Tanjungkarang Barat",
+    "periode": "2026-08",
+    "suhu_rata2_c": 32.48,
+    "curah_hujan_mm": 52.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.04",
+    "nama_kecamatan": "Panjang",
+    "periode": "2026-08",
+    "suhu_rata2_c": 38.53,
+    "curah_hujan_mm": 66.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.05",
+    "nama_kecamatan": "Tanjungkarang Timur",
+    "periode": "2026-08",
+    "suhu_rata2_c": 37.82,
+    "curah_hujan_mm": 53.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.06",
+    "nama_kecamatan": "Tanjungkarang Pusat",
+    "periode": "2026-08",
+    "suhu_rata2_c": 36.37,
+    "curah_hujan_mm": 53.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.07",
+    "nama_kecamatan": "Telukbetung Selatan",
+    "periode": "2026-08",
+    "suhu_rata2_c": 37.03,
+    "curah_hujan_mm": 66.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.08",
+    "nama_kecamatan": "Telukbetung Barat",
+    "periode": "2026-08",
+    "suhu_rata2_c": 32.93,
+    "curah_hujan_mm": 52.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.09",
+    "nama_kecamatan": "Telukbetung Utara",
+    "periode": "2026-08",
+    "suhu_rata2_c": 37.6,
+    "curah_hujan_mm": 66.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.10",
+    "nama_kecamatan": "Rajabasa",
+    "periode": "2026-08",
+    "suhu_rata2_c": 37.51,
+    "curah_hujan_mm": 53.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.11",
+    "nama_kecamatan": "Tanjung Senang",
+    "periode": "2026-08",
+    "suhu_rata2_c": 33.19,
+    "curah_hujan_mm": 53.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.12",
+    "nama_kecamatan": "Sukabumi",
+    "periode": "2026-08",
+    "suhu_rata2_c": 36.12,
+    "curah_hujan_mm": 66.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.13",
+    "nama_kecamatan": "Kemiling",
+    "periode": "2026-08",
+    "suhu_rata2_c": 34.3,
+    "curah_hujan_mm": 43.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.14",
+    "nama_kecamatan": "Labuhan Ratu",
+    "periode": "2026-08",
+    "suhu_rata2_c": 36.74,
+    "curah_hujan_mm": 53.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.15",
+    "nama_kecamatan": "Way Halim",
+    "periode": "2026-08",
+    "suhu_rata2_c": 35.35,
+    "curah_hujan_mm": 53.1,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.16",
+    "nama_kecamatan": "Langkapura",
+    "periode": "2026-08",
+    "suhu_rata2_c": 36.61,
+    "curah_hujan_mm": 43.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.17",
+    "nama_kecamatan": "Enggal",
+    "periode": "2026-08",
+    "suhu_rata2_c": 37.58,
+    "curah_hujan_mm": 66.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.18",
+    "nama_kecamatan": "Kedamaian",
+    "periode": "2026-08",
+    "suhu_rata2_c": 36.82,
+    "curah_hujan_mm": 66.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.19",
+    "nama_kecamatan": "Telukbetung Timur",
+    "periode": "2026-08",
+    "suhu_rata2_c": 34.6,
+    "curah_hujan_mm": 66.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.20",
+    "nama_kecamatan": "Bumi Waras",
+    "periode": "2026-08",
+    "suhu_rata2_c": 38.92,
+    "curah_hujan_mm": 66.3,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.01",
+    "nama_kecamatan": "Kedaton",
+    "periode": "2026-09",
+    "suhu_rata2_c": 35.63,
+    "curah_hujan_mm": 141.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.02",
+    "nama_kecamatan": "Sukarame",
+    "periode": "2026-09",
+    "suhu_rata2_c": 32.24,
+    "curah_hujan_mm": 141.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.03",
+    "nama_kecamatan": "Tanjungkarang Barat",
+    "periode": "2026-09",
+    "suhu_rata2_c": 32.68,
+    "curah_hujan_mm": 120.8,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.04",
+    "nama_kecamatan": "Panjang",
+    "periode": "2026-09",
+    "suhu_rata2_c": 38.52,
+    "curah_hujan_mm": 127.8,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.05",
+    "nama_kecamatan": "Tanjungkarang Timur",
+    "periode": "2026-09",
+    "suhu_rata2_c": 37.72,
+    "curah_hujan_mm": 141.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.06",
+    "nama_kecamatan": "Tanjungkarang Pusat",
+    "periode": "2026-09",
+    "suhu_rata2_c": 36.27,
+    "curah_hujan_mm": 141.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.07",
+    "nama_kecamatan": "Telukbetung Selatan",
+    "periode": "2026-09",
+    "suhu_rata2_c": 36.94,
+    "curah_hujan_mm": 142.6,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.08",
+    "nama_kecamatan": "Telukbetung Barat",
+    "periode": "2026-09",
+    "suhu_rata2_c": 33.13,
+    "curah_hujan_mm": 120.8,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.09",
+    "nama_kecamatan": "Telukbetung Utara",
+    "periode": "2026-09",
+    "suhu_rata2_c": 37.51,
+    "curah_hujan_mm": 142.6,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.10",
+    "nama_kecamatan": "Rajabasa",
+    "periode": "2026-09",
+    "suhu_rata2_c": 37.41,
+    "curah_hujan_mm": 141.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.11",
+    "nama_kecamatan": "Tanjung Senang",
+    "periode": "2026-09",
+    "suhu_rata2_c": 33.09,
+    "curah_hujan_mm": 141.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.12",
+    "nama_kecamatan": "Sukabumi",
+    "periode": "2026-09",
+    "suhu_rata2_c": 36.04,
+    "curah_hujan_mm": 142.6,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.13",
+    "nama_kecamatan": "Kemiling",
+    "periode": "2026-09",
+    "suhu_rata2_c": 34.57,
+    "curah_hujan_mm": 112.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.14",
+    "nama_kecamatan": "Labuhan Ratu",
+    "periode": "2026-09",
+    "suhu_rata2_c": 36.64,
+    "curah_hujan_mm": 141.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.15",
+    "nama_kecamatan": "Way Halim",
+    "periode": "2026-09",
+    "suhu_rata2_c": 35.25,
+    "curah_hujan_mm": 141.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.16",
+    "nama_kecamatan": "Langkapura",
+    "periode": "2026-09",
+    "suhu_rata2_c": 36.88,
+    "curah_hujan_mm": 112.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.17",
+    "nama_kecamatan": "Enggal",
+    "periode": "2026-09",
+    "suhu_rata2_c": 37.49,
+    "curah_hujan_mm": 142.6,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.18",
+    "nama_kecamatan": "Kedamaian",
+    "periode": "2026-09",
+    "suhu_rata2_c": 36.73,
+    "curah_hujan_mm": 142.6,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.19",
+    "nama_kecamatan": "Telukbetung Timur",
+    "periode": "2026-09",
+    "suhu_rata2_c": 34.51,
+    "curah_hujan_mm": 142.6,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.20",
+    "nama_kecamatan": "Bumi Waras",
+    "periode": "2026-09",
+    "suhu_rata2_c": 38.84,
+    "curah_hujan_mm": 142.6,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.01",
+    "nama_kecamatan": "Kedaton",
+    "periode": "2026-10",
+    "suhu_rata2_c": 36.08,
+    "curah_hujan_mm": 117.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.02",
+    "nama_kecamatan": "Sukarame",
+    "periode": "2026-10",
+    "suhu_rata2_c": 32.69,
+    "curah_hujan_mm": 117.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.03",
+    "nama_kecamatan": "Tanjungkarang Barat",
+    "periode": "2026-10",
+    "suhu_rata2_c": 33.35,
+    "curah_hujan_mm": 107.2,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.04",
+    "nama_kecamatan": "Panjang",
+    "periode": "2026-10",
+    "suhu_rata2_c": 38.85,
+    "curah_hujan_mm": 109.0,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.05",
+    "nama_kecamatan": "Tanjungkarang Timur",
+    "periode": "2026-10",
+    "suhu_rata2_c": 38.17,
+    "curah_hujan_mm": 117.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.06",
+    "nama_kecamatan": "Tanjungkarang Pusat",
+    "periode": "2026-10",
+    "suhu_rata2_c": 36.72,
+    "curah_hujan_mm": 117.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.07",
+    "nama_kecamatan": "Telukbetung Selatan",
+    "periode": "2026-10",
+    "suhu_rata2_c": 37.19,
+    "curah_hujan_mm": 102.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.08",
+    "nama_kecamatan": "Telukbetung Barat",
+    "periode": "2026-10",
+    "suhu_rata2_c": 33.81,
+    "curah_hujan_mm": 107.2,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.09",
+    "nama_kecamatan": "Telukbetung Utara",
+    "periode": "2026-10",
+    "suhu_rata2_c": 37.76,
+    "curah_hujan_mm": 102.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.10",
+    "nama_kecamatan": "Rajabasa",
+    "periode": "2026-10",
+    "suhu_rata2_c": 37.86,
+    "curah_hujan_mm": 117.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.11",
+    "nama_kecamatan": "Tanjung Senang",
+    "periode": "2026-10",
+    "suhu_rata2_c": 33.54,
+    "curah_hujan_mm": 117.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.12",
+    "nama_kecamatan": "Sukabumi",
+    "periode": "2026-10",
+    "suhu_rata2_c": 36.28,
+    "curah_hujan_mm": 102.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.13",
+    "nama_kecamatan": "Kemiling",
+    "periode": "2026-10",
+    "suhu_rata2_c": 35.07,
+    "curah_hujan_mm": 111.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.14",
+    "nama_kecamatan": "Labuhan Ratu",
+    "periode": "2026-10",
+    "suhu_rata2_c": 37.09,
+    "curah_hujan_mm": 117.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.15",
+    "nama_kecamatan": "Way Halim",
+    "periode": "2026-10",
+    "suhu_rata2_c": 35.7,
+    "curah_hujan_mm": 117.5,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.16",
+    "nama_kecamatan": "Langkapura",
+    "periode": "2026-10",
+    "suhu_rata2_c": 37.38,
+    "curah_hujan_mm": 111.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.17",
+    "nama_kecamatan": "Enggal",
+    "periode": "2026-10",
+    "suhu_rata2_c": 37.74,
+    "curah_hujan_mm": 102.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.18",
+    "nama_kecamatan": "Kedamaian",
+    "periode": "2026-10",
+    "suhu_rata2_c": 36.98,
+    "curah_hujan_mm": 102.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.19",
+    "nama_kecamatan": "Telukbetung Timur",
+    "periode": "2026-10",
+    "suhu_rata2_c": 34.75,
+    "curah_hujan_mm": 102.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  },
+  {
+    "kdcpum": "18.71.20",
+    "nama_kecamatan": "Bumi Waras",
+    "periode": "2026-10",
+    "suhu_rata2_c": 39.08,
+    "curah_hujan_mm": 102.4,
+    "sumber": "ERA5-Land (Open-Meteo) + Downscaling UHI Landsat 9 (30m)",
+    "is_simulasi": false
+  }
+]

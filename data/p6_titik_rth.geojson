@@ -1,0 +1,695 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.25812,
+          -5.42162
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "nama_rth": "Taman Gajah (Lampung Elephant Park)",
+        "kategori": "Taman Kota",
+        "luas_m2": 14500,
+        "keterangan": "Kecamatan Enggal (Estimasi 1.45 Ha)",
+        "kecamatan": "Enggal",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.42162,
+        "lng": 105.25812,
+        "lon": 105.25812
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.25725,
+          -5.44278
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "nama_rth": "Lapangan Korpri & Taman Kantor Gubernur",
+        "kategori": "Taman Kota",
+        "luas_m2": 28000,
+        "keterangan": "Kecamatan Telukbetung Selatan (Estimasi 2.8 Ha)",
+        "kecamatan": "Telukbetung Selatan",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.44278,
+        "lng": 105.25725,
+        "lon": 105.25725
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.25915,
+          -5.4231
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "nama_rth": "Taman Saburai Enggal",
+        "kategori": "Lapangan Publik",
+        "luas_m2": 21000,
+        "keterangan": "Kecamatan Enggal (Estimasi 2.1 Ha)",
+        "kecamatan": "Enggal",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.4231,
+        "lng": 105.25915,
+        "lon": 105.25915
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2804,
+          -5.3832
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "nama_rth": "PKOR Way Halim (Pusat Kegiatan Olahraga)",
+        "kategori": "Lapangan Publik",
+        "luas_m2": 125000,
+        "keterangan": "Kecamatan Way Halim (Estimasi 12.5 Ha)",
+        "kecamatan": "Way Halim",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.3832,
+        "lng": 105.2804,
+        "lon": 105.2804
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2412,
+          -5.3638
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "nama_rth": "Hutan Kota Kampus Universitas Lampung",
+        "kategori": "Hutan Kota",
+        "luas_m2": 184000,
+        "keterangan": "Kecamatan Rajabasa (Estimasi 18.4 Ha)",
+        "kecamatan": "Rajabasa",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.3638,
+        "lng": 105.2412,
+        "lon": 105.2412
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2458,
+          -5.3674
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "nama_rth": "Embung & RTH Kebun Raya Unila",
+        "kategori": "RTH Pendidikan / Kampus",
+        "luas_m2": 42000,
+        "keterangan": "Kecamatan Rajabasa (Estimasi 4.2 Ha)",
+        "kecamatan": "Rajabasa",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.3674,
+        "lng": 105.2458,
+        "lon": 105.2458
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.25645,
+          -5.43685
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "nama_rth": "Taman Diponegoro Telukbetung",
+        "kategori": "Taman Kota",
+        "luas_m2": 6500,
+        "keterangan": "Kecamatan Telukbetung Utara (Estimasi 0.65 Ha)",
+        "kecamatan": "Telukbetung Utara",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.43685,
+        "lng": 105.25645,
+        "lon": 105.25645
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.25848,
+          -5.42018
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "nama_rth": "Taman Tugu Adipura Bandar Lampung",
+        "kategori": "Taman Kota",
+        "luas_m2": 4500,
+        "keterangan": "Kecamatan Enggal (Estimasi 0.45 Ha)",
+        "kecamatan": "Enggal",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.42018,
+        "lng": 105.25848,
+        "lon": 105.25848
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2654,
+          -5.42825
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "nama_rth": "Stadion Pahoman & RTH Sekitarnya",
+        "kategori": "Lapangan Publik",
+        "luas_m2": 39000,
+        "keterangan": "Kecamatan Telukbetung Utara (Estimasi 3.9 Ha)",
+        "kecamatan": "Telukbetung Utara",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.42825,
+        "lng": 105.2654,
+        "lon": 105.2654
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2589,
+          -5.4052
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "nama_rth": "Taman Makam Pahlawan Tanjungkarang",
+        "kategori": "Taman Kota",
+        "luas_m2": 24000,
+        "keterangan": "Kecamatan Tanjungkarang Pusat (Estimasi 2.4 Ha)",
+        "kecamatan": "Tanjungkarang Pusat",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.4052,
+        "lng": 105.2589,
+        "lon": 105.2589
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2248,
+          -5.4158
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "nama_rth": "Taman Wisata Lembah Hijau",
+        "kategori": "Taman Wisata Alam",
+        "luas_m2": 150000,
+        "keterangan": "Kecamatan Tanjungkarang Barat (Estimasi 15.0 Ha)",
+        "kecamatan": "Tanjungkarang Barat",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.4158,
+        "lng": 105.2248,
+        "lon": 105.2248
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2335,
+          -5.4445
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "nama_rth": "Taman Wisata Alam Wira Garden",
+        "kategori": "Taman Wisata Alam",
+        "luas_m2": 120000,
+        "keterangan": "Kecamatan Telukbetung Barat (Estimasi 12.0 Ha)",
+        "kecamatan": "Telukbetung Barat",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.4445,
+        "lng": 105.2335,
+        "lon": 105.2335
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.1975,
+          -5.3982
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "nama_rth": "Taman Hutan Rakyat Wan Abdul Rachman (Pintu Kemiling)",
+        "kategori": "Hutan Kota",
+        "luas_m2": 250000,
+        "keterangan": "Kecamatan Kemiling (Estimasi 25.0 Ha)",
+        "kecamatan": "Kemiling",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.3982,
+        "lng": 105.1975,
+        "lon": 105.1975
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2178,
+          -5.3905
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "nama_rth": "Lapangan Kalpataru Kemiling",
+        "kategori": "Lapangan Publik",
+        "luas_m2": 18000,
+        "keterangan": "Kecamatan Kemiling (Estimasi 1.8 Ha)",
+        "kecamatan": "Kemiling",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.3905,
+        "lng": 105.2178,
+        "lon": 105.2178
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2985,
+          -5.3819
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "nama_rth": "RTH Kampus UIN Raden Intan Lampung",
+        "kategori": "RTH Pendidikan / Kampus",
+        "luas_m2": 142000,
+        "keterangan": "Kecamatan Sukarame (Estimasi 14.2 Ha)",
+        "kecamatan": "Sukarame",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.3819,
+        "lng": 105.2985,
+        "lon": 105.2985
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.3112,
+          -5.3601
+        ]
+      },
+      "properties": {
+        "id": 16,
+        "nama_rth": "RTH & Embung Kampus ITERA (Batas Sukarame)",
+        "kategori": "RTH Pendidikan / Kampus",
+        "luas_m2": 95000,
+        "keterangan": "Kecamatan Sukarame (Estimasi 9.5 Ha)",
+        "kecamatan": "Sukarame",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.3601,
+        "lng": 105.3112,
+        "lon": 105.3112
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2712,
+          -5.4314
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "nama_rth": "Taman UMKM Bung Karno Gatot Subroto",
+        "kategori": "Taman Kota",
+        "luas_m2": 7500,
+        "keterangan": "Kecamatan Enggal (Estimasi 0.75 Ha)",
+        "kecamatan": "Enggal",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.4314,
+        "lng": 105.2712,
+        "lon": 105.2712
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2546,
+          -5.4328
+        ]
+      },
+      "properties": {
+        "id": 18,
+        "nama_rth": "Taman Masjid Agung Al-Furqon",
+        "kategori": "Taman Kota",
+        "luas_m2": 13000,
+        "keterangan": "Kecamatan Telukbetung Utara (Estimasi 1.3 Ha)",
+        "kecamatan": "Telukbetung Utara",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.4328,
+        "lng": 105.2546,
+        "lon": 105.2546
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2415,
+          -5.4396
+        ]
+      },
+      "properties": {
+        "id": 19,
+        "nama_rth": "Taman Sumur Putri Telukbetung",
+        "kategori": "Taman Wisata Alam",
+        "luas_m2": 19000,
+        "keterangan": "Kecamatan Telukbetung Barat (Estimasi 1.9 Ha)",
+        "kecamatan": "Telukbetung Barat",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.4396,
+        "lng": 105.2415,
+        "lon": 105.2415
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.3175,
+          -5.4685
+        ]
+      },
+      "properties": {
+        "id": 20,
+        "nama_rth": "Lapangan Baruna Panjang",
+        "kategori": "Lapangan Publik",
+        "luas_m2": 16000,
+        "keterangan": "Kecamatan Panjang (Estimasi 1.6 Ha)",
+        "kecamatan": "Panjang",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.4685,
+        "lng": 105.3175,
+        "lon": 105.3175
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.3095,
+          -5.4582
+        ]
+      },
+      "properties": {
+        "id": 21,
+        "nama_rth": "Taman & RTH Pesisir Ketapang Panjang",
+        "kategori": "Hutan Kota",
+        "luas_m2": 22000,
+        "keterangan": "Kecamatan Panjang (Estimasi 2.2 Ha)",
+        "kecamatan": "Panjang",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.4582,
+        "lng": 105.3095,
+        "lon": 105.3095
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2638,
+          -5.4612
+        ]
+      },
+      "properties": {
+        "id": 22,
+        "nama_rth": "Taman Pulau Pasaran (RTH Mangrove)",
+        "kategori": "Hutan Kota",
+        "luas_m2": 31000,
+        "keterangan": "Kecamatan Telukbetung Timur (Estimasi 3.1 Ha)",
+        "kecamatan": "Telukbetung Timur",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.4612,
+        "lng": 105.2638,
+        "lon": 105.2638
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2778,
+          -5.3595
+        ]
+      },
+      "properties": {
+        "id": 23,
+        "nama_rth": "Taman Hutan Kota Way Kandis Tanjung Senang",
+        "kategori": "Hutan Kota",
+        "luas_m2": 46000,
+        "keterangan": "Kecamatan Tanjung Senang (Estimasi 4.6 Ha)",
+        "kecamatan": "Tanjung Senang",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.3595,
+        "lng": 105.2778,
+        "lon": 105.2778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2682,
+          -5.4088
+        ]
+      },
+      "properties": {
+        "id": 24,
+        "nama_rth": "Lapangan Merdeka Tanjungkarang Timur",
+        "kategori": "Lapangan Publik",
+        "luas_m2": 11000,
+        "keterangan": "Kecamatan Tanjungkarang Timur (Estimasi 1.1 Ha)",
+        "kecamatan": "Tanjungkarang Timur",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.4088,
+        "lng": 105.2682,
+        "lon": 105.2682
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2519,
+          -5.3921
+        ]
+      },
+      "properties": {
+        "id": 25,
+        "nama_rth": "RTH Jalur Hijau Jl. Pagar Alam (Kedaton)",
+        "kategori": "Taman Kota",
+        "luas_m2": 8500,
+        "keterangan": "Kecamatan Kedaton (Estimasi 0.85 Ha)",
+        "kecamatan": "Kedaton",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.3921,
+        "lng": 105.2519,
+        "lon": 105.2519
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2314,
+          -5.3992
+        ]
+      },
+      "properties": {
+        "id": 26,
+        "nama_rth": "Taman RTH Langkapura (Bukit Asri)",
+        "kategori": "Taman Kota",
+        "luas_m2": 12500,
+        "keterangan": "Kecamatan Langkapura (Estimasi 1.25 Ha)",
+        "kecamatan": "Langkapura",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.3992,
+        "lng": 105.2314,
+        "lon": 105.2314
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2795,
+          -5.4148
+        ]
+      },
+      "properties": {
+        "id": 27,
+        "nama_rth": "RTH Saburai / Jalur Hijau Kedamaian",
+        "kategori": "Taman Kota",
+        "luas_m2": 9000,
+        "keterangan": "Kecamatan Kedamaian (Estimasi 0.9 Ha)",
+        "kecamatan": "Kedamaian",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.4148,
+        "lng": 105.2795,
+        "lon": 105.2795
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.3045,
+          -5.4125
+        ]
+      },
+      "properties": {
+        "id": 28,
+        "nama_rth": "RTH Perbukitan Sukabumi (Campang Raya)",
+        "kategori": "Hutan Kota",
+        "luas_m2": 54000,
+        "keterangan": "Kecamatan Sukabumi (Estimasi 5.4 Ha)",
+        "kecamatan": "Sukabumi",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.4125,
+        "lng": 105.3045,
+        "lon": 105.3045
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2542,
+          -5.3742
+        ]
+      },
+      "properties": {
+        "id": 29,
+        "nama_rth": "RTH & Taman Labuhan Ratu (Kampung Baru)",
+        "kategori": "Taman Kota",
+        "luas_m2": 11500,
+        "keterangan": "Kecamatan Labuhan Ratu (Estimasi 1.15 Ha)",
+        "kecamatan": "Labuhan Ratu",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.3742,
+        "lng": 105.2542,
+        "lon": 105.2542
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2742,
+          -5.4488
+        ]
+      },
+      "properties": {
+        "id": 30,
+        "nama_rth": "Taman Pesisir Bumi Waras (Sukaraja)",
+        "kategori": "Taman Kota",
+        "luas_m2": 8000,
+        "keterangan": "Kecamatan Bumi Waras (Estimasi 0.8 Ha)",
+        "kecamatan": "Bumi Waras",
+        "sumber": "Digitasi Mandiri Tim IK-04 (Citra Satelit & Verifikasi Lokasi)",
+        "is_simulasi": false,
+        "lat": -5.4488,
+        "lng": 105.2742,
+        "lon": 105.2742
+      }
+    }
+  ]
+}
