@@ -8,7 +8,7 @@ Aplikasi **WebGIS Sistem Pendukung Keputusan (DSS)** untuk memetakan dinamika su
 - Feny Adria Marshela
 
 - **Repository GitHub:** https://github.com/fenyadria/webgis-rth-iklim-bdl
-- **Link Hosting (GitHub Pages):** pulau-panas-kota-dan-prioritas-rth-04.vercel.app
+- **Link Hosting (GitHub Pages):** <https://pulau-panas-kota-dan-prioritas-rth-04.vercel.app>
   
 
 ---
